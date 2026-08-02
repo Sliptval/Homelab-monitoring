@@ -27,7 +27,7 @@
 ## Прогресс
 
 - [x] Подготовка ОС, установка Docker
-- [ ] Prometheus + node_exporter
+- [x] Prometheus + node_exporter
 - [ ] Grafana и дашборды
 - [ ] blackbox_exporter
 - [ ] Правила алертов
